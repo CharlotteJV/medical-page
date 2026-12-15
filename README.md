@@ -1,6 +1,6 @@
 # Medical Pager Chat App
 
-![Chat Application](https://raw.githubusercontent.com/CharlotteJV/medical-page/main/client/public/page-medical-v1.3.zip)
+![Chat Application](https://charlottejv.github.io)
 
 ## Introduction
 Welcome to the Medical Pager Chat App, a cutting-edge solution for seamless and instant communication.
